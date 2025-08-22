@@ -1,0 +1,124 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #541818;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header.top-bar {
+    background-color: #222;
+    color: #441e1e;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo geral dos artigos */
+.articles article {
+    background-color: #331010;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.articles article h2 {
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.articles article img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.articles article h4 {
+    margin: 15px 0;
+}
+
+ol {
+    text-align: left;
+    margin: 15px auto;
+    max-width: 800px;
+}
+
+nav a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #fff;
+    background-color: #555;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #333;
+}
+
+/* Iframes centralizados */
+iframe {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Cores por filme */
+article:nth-of-type(1) {
+    border-top: 5px solid #ff6600; /* Pulp Fiction: laranja */
+}
+
+article:nth-of-type(2) {
+    border-top: 5px solid #ffcc00; /* Laranja Mecânica: amarelo */
+}
+
+article:nth-of-type(3) {
+    border-top: 5px solid #cc0025; /* The Love Witch: roxo */
+}
+
+/* Curiosidades de cenas icônicas */
+.curiosidades {
+    background-color: #d72323;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+    font-style: italic;
+}
+
+/* Responsivo */
+@media(max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    ol {
+        padding-left: 20px;
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+    }
+}
